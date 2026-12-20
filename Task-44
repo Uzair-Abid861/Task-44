@@ -1,0 +1,24 @@
+
+int main() {
+    Queue q(5);
+
+    q.enqueue(2);
+    q.enqueue(3);
+    q.enqueue(4);
+    q.enqueue(5);
+    q.enqueue(6);
+
+    int sum = 0;
+
+    while (!q.isEmpty()) {
+        int value = q.dequeue();
+
+        if (value % 2 == 0) {
+            sum = sum + value;
+        }
+    }
+
+    cout << "Sum of even numbers = " << sum;
+
+    return 0;
+}
